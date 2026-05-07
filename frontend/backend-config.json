@@ -1,0 +1,67 @@
+{
+  "slug": "temis-ad-vacatus",
+  "vertical": "SERVICIOS_PROFESIONALES",
+  "nombre": "TEMIS AD VACATUS",
+  "fecha_creacion": "2026-04-19T00:10:34.674Z",
+  "plan_actual": "FREE",
+  "modulos_activos": [
+    "AGENDA",
+    "CONSULTAS",
+    "BONOS_CONSULTA"
+  ],
+  "planes_disponibles": {
+    "BASIC": {
+      "precio": null,
+      "modulos": [
+        "AGENDA",
+        "CONSULTAS",
+        "BONOS_CONSULTA",
+        "VENTAS",
+        "INVENTARIO_BASICO"
+      ]
+    },
+    "PREMIUM": {
+      "precio": null,
+      "modulos": [
+        "AGENDA",
+        "CONSULTAS",
+        "BONOS_CONSULTA",
+        "VENTAS",
+        "INVENTARIO_ADVANCED",
+        "REPORTES",
+        "MULTI_USUARIO"
+      ]
+    },
+    "ENTERPRISE": {
+      "precio": null,
+      "modulos": [
+        "AGENDA",
+        "CONSULTAS",
+        "BONOS_CONSULTA",
+        "VENTAS",
+        "INVENTARIO_ADVANCED",
+        "REPORTES",
+        "MULTI_USUARIO",
+        "API_DEDICADA"
+      ]
+    }
+  },
+  "datos_negocio": {
+    "especialidad": "Abogado / Bufete",
+    "numero_profesionales": 1,
+    "tarifa_hora": 80000,
+    "consulta_gratis": "si"
+  },
+  "api_config": {
+    "has_api_key": false,
+    "webhooks": [],
+    "custom_domain": null
+  },
+  "historial_planes": [
+    {
+      "plan": "FREE",
+      "fecha_activacion": "2026-04-19T00:10:34.674Z",
+      "motivo": "Alta inicial"
+    }
+  ]
+}

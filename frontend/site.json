@@ -1,0 +1,16 @@
+{
+  "slug": "temis-ad-vacatus",
+  "name": "TEMIS AD VACATUS",
+  "whatsapp": "3227183654",
+  "email": "solucionestemislegal@gmail.com",
+  "address": null,
+  "schedule": null,
+  "slogan": null,
+  "description": "Laura L. Acosta G., abogada y magíster en Derechos Humanos y Sistemas de Protección, brinda asesoría jurídica integral en Bogotá D.C., ofreciendo un acompañamiento cercano, profesional y estratégico en diversas áreas del derecho; su enfoque se basa en entender cada caso de manera personalizada, garantizando claridad, compromiso y soluciones efectivas a través de consultoría, asesoría y gestión de trámites legales, siempre con atención responsable y mediante cita previa, orientada a proteger los derechos e intereses de cada cliente con seriedad, ética y vocación de servicio.",
+  "vertical": "SERVICIOS_PROFESIONALES",
+  "vertical_nombre": "Servicios Profesionales",
+  "plantilla": "base-servicios-profesionales",
+  "createdAt": "2026-04-19T00:10:34.676Z",
+  "updatedAt": "2026-04-19T00:10:34.676Z",
+  "version": "1.0"
+}

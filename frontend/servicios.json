@@ -1,0 +1,37 @@
+{
+  "servicios": [
+    {
+      "id": "consulta-juridica",
+      "nombre": "Consulta Jurídica",
+      "descripcion": "Asesoría legal personalizada",
+      "duracion": "1 hora",
+      "precio": "{{TARIFA_CONSULTA}}",
+      "incluye": [
+        "Análisis del caso",
+        "Orientación legal",
+        "Documentación básica"
+      ],
+      "whatsappMensaje": "Hola, necesito agendar una consulta jurídica",
+      "destacado": true
+    },
+    {
+      "id": "revision-contratos",
+      "nombre": "Revisión de Contratos",
+      "descripcion": "Análisis y revisión de contratos",
+      "precio": "{{TARIFA_REVISION}}",
+      "tiempo": "2-3 días hábiles",
+      "whatsappMensaje": "Hola, necesito revisión de un contrato",
+      "destacado": true
+    },
+    {
+      "id": "representacion-legal",
+      "nombre": "Representación Legal",
+      "descripcion": "Acompañamiento en procesos judiciales",
+      "precio": "Consultar",
+      "whatsappMensaje": "Hola, necesito representación legal",
+      "destacado": false
+    }
+  ],
+  "actualizado": "{{FECHA_ACTUALIZACION}}",
+  "version": "1.0"
+}

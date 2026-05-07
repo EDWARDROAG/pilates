@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{NOMBRE_PROFESIONAL}} - Sobre mí</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js"></script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="logo">
+    <img src="logos/logo.png" alt="{{NOMBRE_PROFESIONAL}}">
+  </div>
+
+  <nav class="nav">
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="sobre-mi.html" class="active">Sobre mí</a>
+    <a href="index.html#contacto">Contacto</a>
+  </nav>
+</header>
+
+<!-- ================= SOBRE MÍ ================= -->
+<section class="sobre-mi-page">
+  <div class="sobre-mi-container">
+    <div class="sobre-mi-imagen">
+      <img src="images/profesional-grande.jpg" alt="{{NOMBRE_PROFESIONAL}}">
+    </div>
+    
+    <div class="sobre-mi-contenido">
+      <h1>Sobre <span>mí</span></h1>
+      
+      <div class="sobre-mi-descripcion">
+        <p>{{DESCRIPCION_COMPLETA}}</p>
+      </div>
+      
+      <div class="sobre-mi-detalles">
+        <div class="detalle">
+          <span class="detalle-icon">📅</span>
+          <span class="detalle-texto"><strong>Experiencia:</strong> {{AÑOS_EXPERIENCIA}}+ años</span>
+        </div>
+        
+        
+        <div class="detalle">
+          <span class="detalle-icon">⚖️</span>
+          <span class="detalle-texto"><strong>Especialidad:</strong> {{ESPECIALIDAD}}</span>
+        </div>
+        <div class="detalle">
+          <span class="detalle-icon">📋</span>
+          <span class="detalle-texto"><strong>Colegiatura:</strong> {{NUMERO_COLEGIATURA}}</span>
+        </div>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      
+      <div class="sobre-mi-contacto">
+        <a href="https://wa.me/{{WHATSAPP}}" class="btn-contacto">
+          <img src="logos/whatsapp.png" alt="WhatsApp">
+          Contactar ahora
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>{{NOMBRE_PROFESIONAL}}</h3>
+      <p>{{DESCRIPCION_CORTA}}</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= WHATSAPP FLOTANTE ================= -->
+<a href="https://wa.me/{{WHATSAPP}}" class="whatsapp-float" target="_blank" rel="noopener">
+  <img src="logos/whatsapp.png" alt="WhatsApp">
+</a>
+
+<script src="js/main.js" type="module"></script>
+</body>
+</html>
